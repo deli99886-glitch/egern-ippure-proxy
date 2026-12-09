@@ -1,0 +1,16 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "ippure.com",
+        "api.123169.xyz",
+        "cf.999831.xyz",
+        "icanhazip.com",
+        "ipapi.co",
+        "ipinfo.io",
+        "myip.ipip.net"
+      ]
+    }
+  ]
+}
