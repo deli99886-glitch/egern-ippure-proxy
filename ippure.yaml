@@ -1,0 +1,17 @@
+# ippure 走 PROXY 规则集（Egern 原生 rule_set）
+# 域名同时给出带点与不带点两种写法，避免实现差异导致一条都不命中
+payload:
+  - ippure.com
+  - .ippure.com
+  - api.123169.xyz
+  - .api.123169.xyz
+  - cf.999831.xyz
+  - .cf.999831.xyz
+  - icanhazip.com
+  - .icanhazip.com
+  - ipapi.co
+  - .ipapi.co
+  - ipinfo.io
+  - .ipinfo.io
+  - myip.ipip.net
+  - .myip.ipip.net
