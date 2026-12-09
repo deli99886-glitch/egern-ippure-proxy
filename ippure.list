@@ -1,0 +1,11 @@
+# ippure 纯净度/指纹检测 走 PROXY 规则集
+# 生成：2026-12-09 by Hermes（真实抓取 https://ippure.com/ 与 /fingerprint 页的 performance 资源域名）
+# 判据：页面并发调用第三方 IP 回显接口做交叉校验，只代理主域会让真实出口 IP 泄漏给第三方，分数掺假
+# 已排除：static.cloudflareinsights.com（纯统计，不影响判分）
+ippure.com
+api.123169.xyz
+cf.999831.xyz
+icanhazip.com
+ipapi.co
+ipinfo.io
+myip.ipip.net
